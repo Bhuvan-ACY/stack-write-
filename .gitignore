@@ -19,3 +19,8 @@ frontend/.env.local
 *.log
 .DS_Store
 Thumbs.db
+
+# Local IDE C/clangd paths
+.vscode/
+c-engine/.clangd
+

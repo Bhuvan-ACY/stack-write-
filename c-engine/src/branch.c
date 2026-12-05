@@ -45,8 +45,13 @@ int branch_manager_init(BranchManager *mgr, const char *document_id, const char 
         return rc;
     }
     if (document_id != NULL) {
+        char *doc_copy = sw_strdup(document_id);
+        if (doc_copy == NULL) {
+            branch_manager_destroy(mgr);
+            return SW_ERR_ALLOC_FAILED;
+        }
         sw_free(mgr->branches[0].document_id);
-        mgr->branches[0].document_id = sw_strdup(document_id);
+        mgr->branches[0].document_id = doc_copy;
     }
     return SW_OK;
 }

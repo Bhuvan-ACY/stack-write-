@@ -1,0 +1,13 @@
+{
+  "name": "smartwrite-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "test": "npm --prefix frontend test",
+    "test:wasm": "node c-engine/tests/test_wasm.mjs",
+    "install:frontend": "npm --prefix frontend install"
+  }
+}

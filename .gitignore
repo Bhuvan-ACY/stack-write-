@@ -22,5 +22,8 @@ Thumbs.db
 
 # Local IDE C/clangd paths
 .vscode/
+.clangd
 c-engine/.clangd
+compile_commands.json
+c-engine/compile_commands.json
 
